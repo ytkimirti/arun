@@ -1,0 +1,11 @@
+{
+  "name": "arun",
+  "private": true,
+  "description": "Run coding agents in isolated Linux workspaces and capture answers, transcripts and patches.",
+  "repository": "github:ytkimirti/arun",
+  "type": "module",
+  "bin": { "arun": "src/cli.ts" },
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "bun test ./test/", "typecheck": "tsc --noEmit", "selftest": "bun src/cli.ts selftest" },
+  "devDependencies": { "@types/bun": "latest", "typescript": "^5" }
+}
